@@ -9,3 +9,9 @@
 - Existing release archives and third-party license notices are retained unchanged.
 - Screenshot provenance remains explicit: captured from the exported Windows app, with the Android image labeled as a Windows-rendered layout preview.
 - Previous gameplay/build tests were not rerun for these documentation-only changes. The Android backup file picker remains unverified on a physical device.
+
+## Completed release verification
+
+Release [`v2.1.0`](https://github.com/edremix/BustEm-HD-Remake/releases/tag/v2.1.0) is published within the private repository (not a draft). It includes the Windows ZIP, Android APK, complete source ZIP under the original `Quellprojekt.zip` filename, and the unchanged release checksum file. GitHub's SHA-256 digests for all four assets match the locally created originals. Every source entry in the release checksum file now has a corresponding release asset.
+
+The README links directly to the verified Windows and Android downloads. All relative Markdown targets in the updated README and installation guides were checked against the committed repository tree; no missing targets remained. Nine screenshot files are present under the documented paths. No gameplay binaries were rebuilt or modified during the review.
