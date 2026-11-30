@@ -8,7 +8,7 @@ A 64-bit Windows computer with a graphics driver supporting OpenGL 3.3. The game
 
 ## Installation and first launch
 
-1. Download `Bustem-2.1.0-Windows.zip`.
+1. Open the private repository's [Releases page](https://github.com/edremix/BustEm-HD-Remake/releases) and download `Bustem-2.1.0-Windows.zip`.
 2. Extract the entire ZIP to a writable folder. Do not launch the executable from inside the ZIP viewer.
 3. Open the extracted `Windows` folder and run `Bustem.exe`.
 4. Select New Game and choose an unlocked level.
@@ -35,7 +35,7 @@ Progress, high scores, edited levels, settings, and the current game are stored 
 
 Close the game before copying this directory as a backup. To restore a backup, close the game and copy the saved files back to the same directory. Keep a separate copy of the current data before replacing it.
 
-To update, close the game, extract the new Windows release into a separate folder, and run its executable. Release 2.0 uses the existing user-data directory. Do not delete that directory while updating. To remove the portable application, delete its extracted folder; retain the user-data folder if you want to keep progress.
+To update, close the game, extract the new Windows release into a separate folder, and run its executable. Release 2.1 uses the existing user-data directory. Do not delete that directory while updating. To remove the portable application, delete its extracted folder; retain the user-data folder if you want to keep progress.
 
 ## Gameplay notes and troubleshooting
 
@@ -56,7 +56,7 @@ Open **Options → Save Backup / Restore**. A `.bustem` backup contains your cur
 3. Wait for the exported confirmation, then use your file manager to copy the file to a PC, external storage, or another safe location.
 4. Keep that copy before uninstalling or resetting the application.
 
-On Android 10 and later, the app requests the system file picker. Select local device storage; remote/cloud document providers are not supported by this Godot build. On Android 7–9, a file dialog is used and Android may ask for storage permission. If the device's file picker cancels or the destination cannot be written, the app reports this and your saved game remains unchanged.
+Windows opens a file dialog so that you can choose the backup location and filename. If you cancel or the destination cannot be written, the app reports this and your saved game remains unchanged.
 
 ### Import after reinstalling
 
@@ -70,10 +70,10 @@ Import replaces the current game, progress, high scores, settings, and edited le
 
 **Undo Last Import** restores the local snapshot taken immediately before the latest import. It also asks for confirmation. This local undo copy is stored inside the app and is not a substitute for your exported file: uninstalling can remove it. Export a backup separately before uninstalling.
 
-Backups preserve individual floor-grain colors and partial explosion sequences. Restoring does not resume gameplay automatically. The backup round-trip and menus were tested on Windows; the new Android file-picker workflow still needs its own device check, independently of the previously confirmed Android gameplay and update tests.
+Backups preserve individual floor-grain colors and partial explosion sequences. Restoring does not resume gameplay automatically. The backup round-trip and menus were tested in the exported Windows application.
 
 ## Verification and notices
 
 The exported Windows release was tested for startup, window/fullscreen switching, controls, music, gameplay, and rendering. Tests on every Windows configuration have not been performed. Exact original physics and all special sequences have not been verified as identical.
 
-See README.md, RELEASE-NOTES-2.0.md, and TEST-REPORT.txt for details. Original and third-party notices are retained in ORIGINAL-LICENSE.txt, GODOT-NOTICES.txt, and FONT-NOTICES.txt.
+See [README.md](README.md), [RELEASE-NOTES-2.1.md](RELEASE-NOTES-2.1.md), and [TEST-REPORT.txt](TEST-REPORT.txt) for details. Original and third-party notices are retained in ORIGINAL-LICENSE.txt, GODOT-NOTICES.txt, and FONT-NOTICES.txt.

@@ -91,6 +91,19 @@ These PNGs were captured from the **exported Windows 2.1 application**, without 
 | --- | --- |
 | ![Backup screen](docs/screenshots/08-backup-and-restore.png) | ![Android layout preview](docs/screenshots/09-android-layout-preview.png) |
 
+## Downloads
+
+Get the Windows ZIP and Android APK from this private repository's [Releases page](https://github.com/edremix/BustEm-HD-Remake/releases). GitHub sign-in and access to this repository are required. The source archive is available directly below.
+
+| Package | File |
+| --- | --- |
+| Windows x64 portable build | `Bustem-2.1.0-Windows.zip` |
+| Android APK | `Bustem-2.1.0-Android.apk` |
+| Complete Godot source project | [Bustem-2.1.0-Source.zip](Bustem-2.1.0-Source.zip) |
+| Download verification | [SHA256SUMS.txt](SHA256SUMS.txt) |
+
+The repository guides reflect the latest documentation corrections. Existing release archives retain their originally packaged documentation.
+
 ## Installation and controls
 
 - [Windows installation and setup](INSTALLATION-WINDOWS.md)

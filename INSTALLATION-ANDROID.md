@@ -8,7 +8,7 @@ Android 7.0 / API 24 or later. Supported processor architectures are ARMv7, ARM6
 
 ## Installation and first launch
 
-1. Transfer `Bustem-2.1.0-Android.apk` to the device.
+1. Download `Bustem-2.1.0-Android.apk` from the private repository's [Releases page](https://github.com/edremix/BustEm-HD-Remake/releases) and transfer it to the device if needed.
 2. Open the APK using the device's file manager.
 3. If Android requests permission for this file manager to install the application, allow it and return to the installation screen. Menu names vary by device.
 4. Complete installation and open Bustem Original Reconstruction.
@@ -21,11 +21,11 @@ No separate data import is needed. The Android package identifier is `org.bustem
 
 The logical playfield remains 240 × 320 units. It scales uniformly and is centered within the safe screen area. Background artwork fills the remaining display. The outline marks the actual arena: extra background space is decorative, and tapping outside the arena does not launch the ball.
 
-Use the on-screen pause control to pause. Open Options to adjust music and sound effects. Music continues across level changes and retains its playback position when muted. Display cutouts and system bars are considered by the layout; behavior still needs verification on physical devices.
+Use the on-screen pause control to pause. Open Options to adjust music and sound effects. Music continues across level changes and retains its playback position when muted. Display cutouts and system bars are considered by the layout; the user has confirmed the previous Android gameplay behavior. The newly added backup file picker is a separate outstanding device check.
 
 ## Updating and saved data
 
-Release 2.0 uses the same package identifier and local signing certificate as earlier reconstruction builds. Install the new APK over the existing application to retain its local data. Uninstalling first can delete saved games, settings, edited levels, and high scores.
+Release 2.1 uses the same package identifier and local signing certificate as earlier reconstruction builds. Install the new APK over the existing application to retain its local data. Uninstalling first can delete saved games, settings, edited levels, and high scores.
 
 If Android reports an incompatible update, confirm that the installed application is the same reconstruction and was signed with the same certificate. Do not uninstall it before considering how to preserve its data. Use the backup export/import procedure below to preserve your data before an uninstall. Automatic Android data backup remains disabled.
 
@@ -69,4 +69,4 @@ Backups preserve individual floor-grain colors and partial explosion sequences. 
 
 The release APK was built, its metadata and signatures were verified, and its signing certificate was compared with version 1.8. Phone, tablet, and square layouts were previewed on Windows. The user has confirmed Android gameplay and installation/update behavior for the previous release. The new backup file-picker workflow has not yet been verified on an Android device. This APK uses the project's existing local development certificate; store publishing requires separate release preparation.
 
-See README.md, RELEASE-NOTES-2.0.md, and TEST-REPORT.txt. Original and third-party notices are retained in ORIGINAL-LICENSE.txt, GODOT-NOTICES.txt, and FONT-NOTICES.txt.
+See [README.md](README.md), [RELEASE-NOTES-2.1.md](RELEASE-NOTES-2.1.md), and [TEST-REPORT.txt](TEST-REPORT.txt). Original and third-party notices are retained in ORIGINAL-LICENSE.txt, GODOT-NOTICES.txt, and FONT-NOTICES.txt.
