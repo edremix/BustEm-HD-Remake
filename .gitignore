@@ -1,0 +1,9 @@
+.godot/
+*.keystore
+*.jks
+.env*
+export_credentials.cfg
+user_data/
+run.json
+original.cfg
+*.bustem

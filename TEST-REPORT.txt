@@ -1,0 +1,87 @@
+Bust'Em HD Remake Windows Mobile PC-Port by edremix
+Release 2.1.0 — save backup verification
+
+24 save-backup checks passed, both headlessly and in the exported Windows app:
+export/read/validation, preview without overwrite, cancel, restore into a clean
+simulation, progress/high scores/editor boards, individual grain colors and
+fractional mass, explicit resume, undo, invalid/future envelopes, checksum
+mismatch, malformed game/settings, missing files, partial Nuke resume and
+completion, settings-only backup. No failures.
+
+Regression checks passed: 224 individual-grain, 26,516 HUD/sand,
+176,581 bomb/boundary, 21 Nuke, 58,475 engine, and 2,711 HD/music checks.
+Native UI screenshots cover Options, backup menu, confirmation, restored status,
+and portrait Android layout preview. Gameplay physics and level data unchanged.
+
+Windows and Android release builds: version 2.1.0; Android code 11.
+Android signature and upgrade certificate checked. Source archives exclude keys.
+The user has confirmed previous Android gameplay and installation/update tests.
+The new Android system file-picker workflow has not yet had a device test.
+Godot 4.5.2 native Android file dialogs require Android 10+ and local storage;
+Android 7–9 uses the file dialog with legacy storage permissions.
+The original 2.0 release archives remain available separately.
+No store or commercial publication is included.
+
+Previous release verification:
+
+Bust'Em HD Remake Windows Mobile PC-Port by edremix
+Release 2.0.0 — verification summary
+
+RELEASE BUILD
+Windows and Android were exported as release builds.
+Windows file/product version: 2.0.0.0. Android version: 2.0.0, code 10.
+Android package: org.bustem.reconstruction; ARMv7, ARM64, and x86_64.
+Minimum API 24; target API 35. APK is not debuggable.
+APK v2/v3 signatures verified. Certificate matches version 1.8 for updates.
+The local development certificate is retained; no store release is included.
+The Windows executable has no publisher signature.
+
+COMPATIBILITY
+Gameplay, level data, collision, particle, and HD rendering files were
+compared byte-for-byte against the 1.8 source archive at the 2.0 release.
+Only version metadata and menu version display changed for that release.
+The user-data directory remains unchanged.
+
+AUTOMATED CHECKS — ALL PASSED
+224 individual-grain checks: whole-grain colors during transfer, unchanged
+destination colors, material conservation, and save/reload color persistence.
+26,516 HUD/sand checks: readable single-row HUD, gaps for extreme values,
+maximum depth, lateral spread, material conservation, and safe launch.
+176,581 bomb/boundary checks: final-block pickup, pause/resume, fading before
+completion and bonus, single bonus award, level 100, partial explosions,
+Dynamite, 2,927 clipped sand polygons, and 38,154 lower-mask cells.
+21 Nuke checks: progressive destruction, delayed completion, pause/resume,
+saved effect progress, smooth fade, no duplicate bonus, and final level.
+58,475 engine checks; 849 HD-material checks; 2,711 HD/music checks.
+
+NATIVE VERIFICATION
+Windows release mode and version, windowed start/F11, music playback beyond
+the old loop, mute/resume, menu/touch navigation, gameplay, and graphics.
+Five themes were rendered with 10,047 to 13,972 individually colored floor
+grains, preserving all five test colors; each grain was below 1 x 0.31
+logical units. Settled depth remains bounded at 30 logical units.
+Android phone/tablet/square layouts were previewed on Windows.
+No Android device or emulator test has been performed.
+
+PACKAGING
+ZIP integrity and SHA-256 sums checked. Source packages exclude signing keys
+and local Godot import caches. No store or external-service publication.
+
+HISTORICAL CHANGES
+1.8: replaced solid floor columns with separate grains; preserved whole-grain
+colors during flow. Quantities below one stored grain combine proportionally.
+1.7: final explosions wait for the shared six-second aftermath. Smart Bomb
+uses a 1.25-second main blast and 0.85-second local bursts; Dynamite uses a
+1.25-second blast. Floor silhouette inset 0.7 units; airborne mask inset 1.4.
+1.6: 169 high-resolution material profiles, 16 texture pixels per logical
+unit, mipmaps, high-resolution ball materials, smooth paddle, MSDF size 128.
+1.5: progressive Nuke destruction and complete fading before level completion.
+1.4: larger HUD and flowing sand; a 2,000-unit test pile spread to 119 columns,
+with maximum depth 10.05 and maximum adjacent height difference 0.18.
+Earlier checks: 141 respawn/layout and 834 fixed-arena/particle/persistence
+checks passed. Individual earlier reports describe their respective builds.
+
+LIMITS
+This is a native reconstruction, not a Windows Mobile operating-system port
+or emulator. Exact original physics and special flows remain unverified as
+1:1 identical. Original data and third-party license notices are retained.
