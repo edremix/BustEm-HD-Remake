@@ -97,8 +97,8 @@ Get the Windows ZIP and Android APK from this private repository's [Releases pag
 
 | Package | File |
 | --- | --- |
-| Windows x64 portable build | `Bustem-2.1.0-Windows.zip` |
-| Android APK | `Bustem-2.1.0-Android.apk` |
+| Windows x64 portable build | [Bustem-2.1.0-Windows.zip](https://github.com/edremix/BustEm-HD-Remake/releases/download/v2.1.0/Bustem-2.1.0-Windows.zip) |
+| Android APK | [Bustem-2.1.0-Android.apk](https://github.com/edremix/BustEm-HD-Remake/releases/download/v2.1.0/Bustem-2.1.0-Android.apk) |
 | Complete Godot source project | [Bustem-2.1.0-Source.zip](Bustem-2.1.0-Source.zip) |
 | Download verification | [SHA256SUMS.txt](SHA256SUMS.txt) |
 
