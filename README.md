@@ -6,6 +6,8 @@ A modernized reconstruction of the Windows Mobile game Bust'Em, built in Godot 4
 
 This repository is maintained privately for personal archiving and development. It is an unofficial project, not an official release by the original developer.
 
+<a href="https://www.buymeacoffee.com/edremix" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
+
 ![HD title screen](docs/screenshots/01-main-menu.png)
 
 ## What was rebuilt and improved
