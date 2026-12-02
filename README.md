@@ -1,4 +1,4 @@
-# Bust'Em HD Remake Windows Mobile PC-Port by edremix
+# Bust'Em HD Remake Windows Mobile native PC-Port by edremix
 
 **Native Windows and Android HD reconstruction · Version 2.1.0**
 
