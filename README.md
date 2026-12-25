@@ -4,7 +4,7 @@
 
 A modernized reconstruction of the Windows Mobile game Bust'Em, built in Godot 4.5.2. The project combines the original level data and selected original resources with high-resolution materials, refined rendering, longer music arrangements, extensive debris effects, and native desktop/touch controls. It runs directly on Windows and Android without a Windows Mobile emulator.
 
-This repository is maintained privately for personal archiving and development. It is an unofficial project, not an official release by the original developer.
+This repository contains an unofficial archival/development project and is currently publicly visible on GitHub. It is an unofficial project, not an official release by the original developer.
 
 <a href="https://www.buymeacoffee.com/edremix" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
 
@@ -97,7 +97,7 @@ These PNGs were captured from the **exported Windows 2.1 application**, without 
 
 ## Downloads
 
-Get the Windows ZIP and Android APK from this private repository's [Releases page](https://github.com/edremix/BustEm-HD-Remake/releases). GitHub sign-in and access to this repository are required. The source archive is available directly below.
+Get the Windows ZIP and Android APK from the [public v2.1.0 release](https://github.com/edremix/BustEm-HD-Remake/releases/tag/v2.1.0). The source archive is also listed below. No new distribution rights are asserted.
 
 | Package | File |
 | --- | --- |
